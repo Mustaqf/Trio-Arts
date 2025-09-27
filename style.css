@@ -1,0 +1,398 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.all_content {
+    padding-top: 150px;
+    background-color: rgb(0, 76, 10);
+}
+
+.navbar {
+    top: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background-color: rgb(0, 76, 10)
+}
+
+hr {
+    box-sizing: border-box;
+    border: 1px solid rgb(164, 140, 0);
+    background: rgb(164, 140, 0);
+    margin: 0px 80px;
+
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: rgb(208, 223, 109);
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.navbar img {
+    height: 100px;
+    object-fit: fill;
+    animation-name: rotateing;
+    animation-duration: 2s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    transform-style: preserve-3d;
+
+}
+
+button {
+    height: 60px;
+    width: 180px;
+    border-radius: 30px;
+    border: none;
+    background-color: transparent;
+
+}
+
+button a {
+    border-radius: 30px;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(208, 223, 109);
+    color: rgb(208, 223, 109);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn a {
+    border-radius: 30px;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(0, 76, 10);
+    color: rgb(0, 76, 10);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button a:hover {
+    background-color: rgb(208, 223, 109);
+    color: rgb(0, 76, 10);
+}
+
+nav a:hover {
+    transform: translateY(-5px);
+
+}
+
+.hero {
+    height: 400px;
+    width: 100%;
+    background-image: url(assets/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    padding: 60px 80px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    color: rgb(42, 97, 5);
+    font-size: 35px;
+    font-weight: 700;
+    padding-top: 100px;
+    padding-left: 20px;
+}
+
+#hero_section {
+    padding: 50px 80px;
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 80px;
+    gap: 50px;
+}
+
+.services {
+    padding: 20px 80px;
+    color: rgb(208, 223, 109);
+    font-size: 24px;
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    width: 260px;
+    color: rgb(208, 223, 109);
+    font-weight: 600;
+
+}
+
+.service img {
+    height: 300px;
+    width: 100%;
+    border-top: 20px;
+    object-fit: fill;
+    border-radius: 20px;
+    animation-name: only_rotate;
+    animation-duration: 0.5s;
+    animation-iteration-count: 2;
+    animation-direction: alternate;
+    transition: 0.3s;
+}
+
+.service h2 {
+    font-size: 20px;
+    text-align: center;
+}
+
+.service img:hover {
+    transform: scale(1.08);
+}
+
+.grid_about {
+    display: flex;
+    flex-direction: row;
+    padding: 10px 80px;
+    gap: 20px;
+    padding-top: 50px;
+
+}
+
+.image_card {
+    width: 100%;
+    height: 100%;
+}
+
+.image_card img {
+    width: 300px;
+    height: 350px;
+    object-fit: fill;
+    animation-name: card;
+    animation-iteration-count: 1;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+.image_card_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    color: rgb(208, 223, 109);
+    font-weight: 600;
+    padding: 20px;
+}
+
+.image_card_text p {
+    line-height: 25px;
+    font-size: 18px;
+}
+
+.about_us {
+    font-size: 24;
+    color: rgb(208, 223, 109);
+    padding: 20px 80px;
+}
+
+.experiences {
+    display: flex;
+    flex-direction: row;
+    padding: 50px 80px;
+    padding-left: 180px;
+    padding-top: 80px;
+}
+
+.expert h1 {
+    font-size: 40px;
+}
+
+.expert p {
+    font-size: 18px;
+}
+
+footer {
+    background-color: black;
+    color: rgb(208, 223, 109);
+    padding: 80px 0px;
+}
+.footer_top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+    padding: 0px 80px;
+    padding-top: 50px;
+}
+.top_left {
+    color: rgb(208, 223, 109);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.top_left img {
+    height: 100px;
+}
+.top_right{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+.email_input{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border: 1px solid rgb(208, 223, 109);
+    padding: 10px 30px;
+    border-radius: 50px;
+    background: transparent;
+    color: rgb(208, 223, 109);
+}
+.email_input input{
+    border: none;
+    background: transparent;
+    color: rgb(208, 223, 109);
+}
+.email_input input:focus{
+    border: none;
+    outline: none;
+}
+.connect{
+    padding: 10px 30px;
+    border: 1px solid rgb(208, 223, 109);
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.footer_bottom{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 0px 80px;
+}
+.bottom_right{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+.connect:hover{
+    background-color: rgb(208, 223, 109);
+    color: black;
+}
+@media (max-width:600px){
+    nav a{
+        display: none;
+    }
+    .navbar button{
+        display: none;
+    }
+    .navbar{
+        width: 400px;
+    }
+    .grid_about{
+        display: flex;
+        flex-direction: column  ;
+    }
+    .about_us{
+        padding: 5px 30px;
+        font-size: 12px;
+    }
+    .experiences{
+        padding: 5px 30px;
+    }
+    .experiences h1{
+        font-size: 12px;
+    }
+    .experiences p{
+        font-size: 10px;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        font-size: 12px;
+    }
+    .footer_top{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+    }
+    .footer_bottom{
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+
+}
+@keyframes rotateing {
+    from {
+        transform: rotateY(0deg);
+
+    }
+
+    to {
+        transform: rotateY(360deg);
+        scale: 1.2;
+        transition: ease-out;
+    }
+}
+
+@keyframes only_rotate {
+    from {
+        transform: rotateY(0deg);
+
+    }
+
+    to {
+        transform: rotateY(360deg);
+        transition: ease-out;
+    }
+}
+
+@keyframes card {
+    0% {
+        transform: scale(1.02);
+        transition: ease-out;
+    }
+
+}
